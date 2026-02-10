@@ -1,5 +1,5 @@
 [project]
-name = "robotframework-mcp"
+name = "iflow-mcp_sourcefuse-robotframework-mcp"
 version = "1.0.0"
 description = "Robot Framework MCP Server for code generation"
 authors = [
@@ -19,9 +19,9 @@ dependencies = [
 robotframework-mcp = "run_mcp:main"
 
 [project.urls]
-Homepage = "https://github.com/sourcefuse/robotframework-MCP"
-Repository = "https://github.com/sourcefuse/robotframework-MCP.git"
-Issues = "https://github.com/sourcefuse/robotframework-MCP/issues"
+Homepage = "https://github.com/iflow-mcp/sourcefuse-robotframework-mcp"
+Repository = "https://github.com/iflow-mcp/sourcefuse-robotframework-mcp.git"
+Issues = "https://github.com/iflow-mcp/sourcefuse-robotframework-mcp/issues"
 
 [build-system]
 requires = ["setuptools>=61.0", "wheel"]
